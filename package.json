@@ -21,7 +21,7 @@
     "esbuild": "0.28.2",
     "@rollup/plugin-commonjs": "29.1.2",
     "glob": "15.0.9",
-    "minimatch": "11.0.20",
+    "minimatch": "11.0.21",
     "tar": "8.1.12"
   },
   "devDependencies": {
