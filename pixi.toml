@@ -17,7 +17,7 @@ hypothesis = ">=6.155.7,<7"
 ruff = ">=0.17.8,<0.18"
 basedpyright = ">=1.39.8,<2"
 mutmut = ">=3.5.0,<4"
-scalene = ">=1.5.51,<2"
+scalene = ">=2.4,<3"
 mojo = ">=1.0.0b2,<2"
 huggingface_hub = ">=2.8,<3"
 
