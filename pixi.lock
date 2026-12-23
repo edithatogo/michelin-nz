@@ -125,7 +125,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/readline-8.3-h853b02a_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ruff-0.17.8-hf19af3b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/s2n-1.7.16-h0b383e7_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/scalene-1.5.51-py314ha160325_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/scalene-2.4.0-py314hc75f4c6_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/setproctitle-1.3.7-py314h0f05182_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/simdjson-5.3.0-h4dbf13b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/snappy-1.3.1-h7edda9a_2.conda
@@ -379,7 +379,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/readline-8.3-h46df422_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/ruff-0.17.8-h4140662_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/s2n-1.7.16-hdfadd15_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/scalene-1.5.51-py314h93ecee7_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/scalene-2.4.0-py314h7eaf05a_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/setproctitle-1.3.7-py314ha14b1ff_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/simdjson-5.3.0-he80e296_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/snappy-1.3.1-h71c68b4_2.conda
@@ -2119,27 +2119,28 @@ packages:
     - s2n >=1.7.16,<1.7.17.0a0
   size: 391430
   timestamp: 1797779024367
-- conda: https://conda.anaconda.org/conda-forge/linux-64/scalene-1.5.51-py314ha160325_1.conda
-  sha256: abaa17ef817c1d74a3dcd3016593bcbae5329231b7eff4ae1440d61fa0f99bb3
-  md5: a03ede67b37d5aabe0a35e5c7486a393
+- conda: https://conda.anaconda.org/conda-forge/linux-64/scalene-2.4.0-py314hc75f4c6_0.conda
+  sha256: 32c7ede6dec0bee235b5baf42eb0bd12eb1c68f68e6213bef3fb02581f808926
+  md5: 900127618936c0b8e898dbb9b40cd40a
   depends:
   - __glibc >=2.17,<3.0.a0
   - cloudpickle >=2.2.1
   - jinja2 >=3.0.3
-  - libgcc >=14
-  - libstdcxx >=14
-  - numpy >=1.24.0,!=1.27
+  - libgcc >=15
+  - libstdcxx >=15
+  - numpy >=2.3.4
   - nvidia-ml-py >=12.555.43
   - psutil >=5.9.2
   - pydantic >=2.6
   - python >=3.14,<3.15.0a0
   - python_abi 3.14.* *_cp314
+  - pyyaml >=6.0
   - rich >=10.7.0
   - wheel >=0.36.1
   license: MIT AND Apache-2.0
   run_exports: {}
-  size: 997084
-  timestamp: 1762179294556
+  size: 1276253
+  timestamp: 1797954668244
 - conda: https://conda.anaconda.org/conda-forge/linux-64/setproctitle-1.3.7-py314h0f05182_0.conda
   sha256: 815c40cd99e76cfa0763167478b5b12d2934113283fd3a1dc67343a8e83a7ca6
   md5: 431141f712fc1e7f69b9a666db5cc7d1
@@ -4705,26 +4706,27 @@ packages:
     - s2n >=1.7.16,<1.7.17.0a0
   size: 283969
   timestamp: 1797779023926
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/scalene-1.5.51-py314h93ecee7_1.conda
-  sha256: 7235dec1777a1925e270225ac48c917708781efa0cebd5b04db787e282fb33a0
-  md5: ed6e6d867b73263c164e96ceb069be7b
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/scalene-2.4.0-py314h7eaf05a_0.conda
+  sha256: acbd223e627f8d85b5743a2417b50d3f2133bc7a277e21aa7d2737eb88378c73
+  md5: 30e542a1c4858bd30411bad23dc3df43
   depends:
   - __osx >=11.0
   - cloudpickle >=2.2.1
   - jinja2 >=3.0.3
-  - libcxx >=19
-  - numpy >=1.24.0,!=1.27
+  - libcxx >=21
+  - numpy >=2.3.4
   - psutil >=5.9.2
   - pydantic >=2.6
   - python >=3.14,<3.15.0a0
   - python >=3.14,<3.15.0a0 *_cp314
   - python_abi 3.14.* *_cp314
+  - pyyaml >=6.0
   - rich >=10.7.0
   - wheel >=0.36.1
   license: MIT AND Apache-2.0
   run_exports: {}
-  size: 900459
-  timestamp: 1762179981234
+  size: 1157439
+  timestamp: 1797954898090
 - conda: https://conda.anaconda.org/conda-forge/osx-arm64/setproctitle-1.3.7-py314ha14b1ff_0.conda
   sha256: 76f5d57709141ebba6128912d9b5b5007d37484d7d2baf441c47be64673e629a
   md5: 3ac7ab12bb48de8c9684a94ab2c78b34
