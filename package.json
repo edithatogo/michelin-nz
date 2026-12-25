@@ -21,7 +21,7 @@
     "esbuild": "0.28.2",
     "@rollup/plugin-commonjs": "29.1.2",
     "glob": "15.0.12",
-    "minimatch": "11.0.22",
+    "minimatch": "11.0.23",
     "tar": "8.2.1",
     "parse5": "8.1.1"
   },
