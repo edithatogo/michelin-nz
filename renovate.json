@@ -5,6 +5,14 @@
     {
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true
+    },
+    {
+      "description": "Retain the Python versions available to Scalene when widening the Pixi range",
+      "matchManagers": ["pixi"],
+      "matchFileNames": ["pixi.toml"],
+      "matchPackageNames": ["python"],
+      "rangeStrategy": "widen",
+      "automerge": false
     }
   ]
 }
