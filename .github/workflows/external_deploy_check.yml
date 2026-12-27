@@ -6,6 +6,9 @@ on:
     # Weekly, after regular daily deployment has had time to complete.
     - cron: "30 1 * * 1"
 
+permissions:
+  contents: read
+
 jobs:
   external-check:
     runs-on: ubuntu-latest
