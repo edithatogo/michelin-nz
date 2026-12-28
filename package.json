@@ -20,9 +20,9 @@
   "overrides": {
     "esbuild": "0.28.2",
     "@rollup/plugin-commonjs": "29.1.2",
-    "glob": "15.0.15",
-    "minimatch": "11.0.27",
-    "tar": "8.2.1",
+    "glob": "15.0.17",
+    "minimatch": "11.0.28",
+    "tar": "8.2.3",
     "parse5": "8.1.1"
   },
   "devDependencies": {
