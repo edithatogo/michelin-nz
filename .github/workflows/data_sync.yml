@@ -3,6 +3,12 @@ name: Scheduled Data Sync & Deployment
 on:
   push:
     branches: [main]
+    # Maintenance-only changes do not need to publish a new Space build.
+    paths-ignore:
+      - .github/workflows/merge-conflict-reconcile.yml
+      - .github/workflows/local-agent-maintenance.yml
+      - .github/workflows/data_sync.yml
+      - renovate.json
   schedule:
     # Runs at 00:00 UTC daily
     - cron: "0 0 * * *"
