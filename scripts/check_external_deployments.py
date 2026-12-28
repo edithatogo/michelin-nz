@@ -16,7 +16,10 @@ REQUIRE_ZENODO = os.environ.get("REQUIRE_ZENODO", "1") == "1"
 
 
 def get_json(url: str) -> tuple[int, object]:
-    response = requests.get(url, timeout=20)
+    try:
+        response = requests.get(url, timeout=20)
+    except requests.RequestException:
+        return 0, {}
     try:
         payload: object = response.json()
     except json.JSONDecodeError:
