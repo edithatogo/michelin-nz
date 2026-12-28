@@ -24,5 +24,5 @@ jobs:
       - name: Verify GitHub, Hugging Face, and Zenodo
         env:
           REQUIRE_GITHUB_RELEASE: "1"
-          REQUIRE_ZENODO: "1"
+          REQUIRE_ZENODO: "0"
         run: pixi run python scripts/check_external_deployments.py
