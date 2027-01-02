@@ -16,3 +16,8 @@ repos:
   hooks:
   - id: end-of-file-fixer
   - id: trailing-whitespace
+- repo: https://github.com/astral-sh/ruff-pre-commit
+  rev: 580f4ecf88124e8226fb96231fe92f115d14b339 # v0.17.8
+  hooks:
+  - id: ruff-check
+  - id: ruff-format

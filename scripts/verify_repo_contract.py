@@ -94,7 +94,7 @@ def run_linters():
         return False
     print("OK Ruff linting checks passed.")
 
-    print("Running basedpyright typechecker checks...")
+    print("Running ty typechecker checks...")
     res_pr = subprocess.run(
         ["pixi", "run", "typecheck"],
         capture_output=True,
@@ -102,10 +102,10 @@ def run_linters():
         text=True,
     )
     if res_pr.returncode != 0:
-        print("FAIL basedpyright typechecking failed:")
+        print("FAIL ty typechecking failed:")
         print(res_pr.stderr or res_pr.stdout)
         return False
-    print("OK basedpyright typechecking passed.")
+    print("OK ty typechecking passed.")
     return True
 
 

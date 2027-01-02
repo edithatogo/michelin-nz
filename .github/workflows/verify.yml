@@ -51,7 +51,7 @@ jobs:
       - name: Install Node Dependencies
         run: npm ci
 
-      - name: Run Python Typechecker (basedpyright)
+      - name: Run Python Typechecker (ty)
         run: pixi run typecheck
 
       - name: Run Javascript Linter (ESLint)
