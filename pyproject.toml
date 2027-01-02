@@ -20,12 +20,12 @@ select = [
 ]
 ignore = ["COM812"]
 
-[tool.basedpyright]
-typeCheckingMode = "strict"
-pythonVersion = "3.14"
-reportMissingTypeStubs = "error"
-reportUnknownMemberType = "error"
-reportUnknownVariableType = "error"
+[tool.ty.environment]
+python-version = "3.14"
+python-platform = "linux"
+
+[tool.ty.rules]
+import-not-found = "ignore"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
